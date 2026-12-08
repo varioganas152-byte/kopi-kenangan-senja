@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenangan Senja - Coffee Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">kenangan<span>senja.</span></a>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <div class="icons">
+        <i class="fas fa-search" id="search-btn"></i>
+        <i class="fas fa-shopping-cart" id="cart-btn"></i>
+        <i class="fas fa-bars" id="menu-btn"></i>
+    </div>
+</header>
+
+<section class="home" id="home">
+    <div class="content">
+        <h1>Mari Nikmati<br>Secangkir <span>Kopi</span></h1>
+        <p>
+            Nikmati setiap momen indah dengan secangkir kopi terbaik.
+            Temukan rasa dan suasana yang membuatmu nyaman.
+        </p>
+        <a href="#menu" class="btn">Beli Sekarang</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Tentang <span>Kami</span></h2>
+
+    <div class="about-container">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+            alt="Suasana kedai kopi">
+        </div>
+
+        <div class="about-text">
+            <h3>Kenapa Memilih Kopi Kami?</h3>
+            <p>
+                Kenangan Senja merupakan tempat terbaik untuk menikmati
+                secangkir kopi dengan suasana yang nyaman dan tenang.
+            </p>
+            <p>
+                Kami menggunakan biji kopi pilihan dengan kualitas
+                terbaik untuk memberikan cita rasa yang istimewa
+                di setiap tegukan.
+            </p>
+            <a href="#menu" class="btn">Pelajari Lebih Lanjut</a>
+        </div>
+    </div>
+</section>
+
+<section class="menu" id="menu">
+    <h2><span>Menu</span> Kami</h2>
+    <p class="section-desc">
+        Temukan berbagai pilihan kopi favorit dengan rasa
+        yang nikmat dan harga bersahabat.
+    </p>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=500" alt="Espresso">
+            <h3>- Espresso -</h3>
+            <p>Rp15.000</p>
+            <button onclick="addCart('Espresso',15000)">Pesan</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Cappuccino">
+            <h3>- Cappuccino -</h3>
+            <p>Rp20.000</p>
+            <button onclick="addCart('Cappuccino',20000)">Pesan</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Latte">
+            <h3>- Cafe Latte -</h3>
+            <p>Rp22.000</p>
+            <button onclick="addCart('Cafe Latte',22000)">Pesan</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="Americano">
+            <h3>- Americano -</h3>
+            <p>Rp18.000</p>
+            <button onclick="addCart('Americano',18000)">Pesan</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=500" alt="Mocha">
+            <h3>- Mocha -</h3>
+            <p>Rp25.000</p>
+            <button onclick="addCart('Mocha',25000)">Pesan</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500" alt="Kopi Susu">
+            <h3>- Kopi Susu -</h3>
+            <p>Rp18.000</p>
+            <button onclick="addCart('Kopi Susu',18000)">Pesan</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Kontak <span>Kami</span></h2>
+    <p class="section-desc">
+        Hubungi kami untuk informasi dan pemesanan.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="map">
+            <iframe
+                src="https://maps.google.com/maps?q=Pamekasan%20Madura&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <form id="contact-form">
+            <div class="input-box">
+                <i class="fas fa-user"></i>
+                <input type="text" id="nama" placeholder="nama" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" placeholder="email" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-phone"></i>
+                <input type="tel" id="hp" placeholder="no hp" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-comment"></i>
+                <input type="text" id="pesan" placeholder="pesan" required>
+            </div>
+
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+    </div>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+    </div>
+
+    <p>Created by <span>Kenangan Senja</span> | © 2026.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
